@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+uv.lock
+# Snapshots of my Mac and raw audit logs never leave this machine.
+state/
